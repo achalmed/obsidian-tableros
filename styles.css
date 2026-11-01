@@ -1,0 +1,21 @@
+/* Tableros — las cajas de la agrupación sugerida y las áreas de los ajustes. */
+.tableros-grupo {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  padding: 0.6em 0.9em;
+  margin: 0.5em 0;
+}
+.tableros-botones button {
+  margin-right: 0.5em;
+}
+.tableros-parrafo {
+  margin: 0.5em 0;
+}
+.tableros-ruta {
+  color: var(--text-muted);
+}
+.tableros-area {
+  width: min(24em, 100%);
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-small);
+}

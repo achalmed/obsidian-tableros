@@ -1,0 +1,10 @@
+{
+  "id": "tableros",
+  "name": "Tableros",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "Tableros con vistas en bloques de código (bandeja, proyectos, salud, notas al azar, búsqueda por campos y agrupación sugerida de tareas) leídas de la caché de metadatos, sin Dataview; órdenes para abrir cada tablero.",
+  "author": "achalmed",
+  "authorUrl": "https://github.com/achalmed",
+  "isDesktopOnly": false
+}

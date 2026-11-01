@@ -1,0 +1,17 @@
+{
+  "name": "obsidian-tableros",
+  "version": "0.1.0",
+  "description": "Complemento de Obsidian: tableros con vistas en bloques de código (bandeja, proyectos, salud, aleatoria, buscar, agrupar) leídas de la caché de metadatos, sin Dataview; órdenes para abrir cada tablero.",
+  "type": "module",
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "dev": "node esbuild.config.mjs --vigilar",
+    "test": "node --test prueba/*.test.js"
+  },
+  "keywords": ["obsidian", "obsidian-plugin", "dashboard", "inline-fields", "gtd", "projects", "inbox"],
+  "author": "achalmed",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
