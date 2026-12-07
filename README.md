@@ -1,4 +1,8 @@
-# Tableros
+---
+tipo: readme
+estado: activo
+---
+# obsidian-tableros/ — Tableros, el complemento de vistas que se recalculan solas
 
 Complemento de Obsidian para armar **tableros** con vistas que se recalculan solas: la bandeja por procesar, los
 proyectos con su siguiente acción, la salud del vault, notas antiguas al azar, una búsqueda por campos y la agrupación
