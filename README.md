@@ -9,6 +9,12 @@ proyectos con su siguiente acción, la salud del vault, notas antiguas al azar, 
 sugerida de tareas por tema. Cada vista es un bloque de código; no hace falta Dataview ni escribir consultas.
 
 ````markdown
+![Abrir un tablero: la orden «Abrir tablero…» lista los tableros del vault con su ruta, para saltar a cualquiera sin buscarlo](docs/capturas/tableros-selector.png)
+
+![El tablero Proyectos: el tablero ya abierto: sus propiedades, la regla del método arriba y las vistas «Activos», «En espera» y «Algún día» con sus columnas, recalculadas al abrir y sin Dataview](docs/capturas/tableros.png)
+
+Todas las capturas del proyecto, en [docs/capturas.md](docs/capturas.md).
+
 ## Proyectos
 
 ```tablero proyectos
